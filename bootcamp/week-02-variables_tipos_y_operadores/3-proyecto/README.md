@@ -7,6 +7,12 @@
 **Prerrequisitos**: los tres ejercicios de la semana terminados; tu proyecto de la
 semana 01 con el pull request `week-01` fusionado en `main`.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué se añade y por qué ahora
 
 La ficha de la semana 01 solo decía qué es tu sistema. Ahora sabes guardar datos con su
